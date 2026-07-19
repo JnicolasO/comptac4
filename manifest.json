@@ -1,0 +1,30 @@
+{
+  "short_name": "Virement",
+  "name": "Virement — suivi mensuel",
+  "description": "Suivi des virements mensuels depuis janvier 2025",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0B3D3A",
+  "background_color": "#E8F0EE",
+  "lang": "fr"
+}
